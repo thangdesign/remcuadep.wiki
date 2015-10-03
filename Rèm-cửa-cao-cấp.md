@@ -11,3 +11,5 @@ Việc khéo léo kết hợp giữa cách bài trí thông minh của không gi
  
 Ngoài vẻ đẹp thanh lịch mang tính thời thượng của rèm cửa, các tiện nghi, sự an toàn cho sức khỏe người tiêu dùng cùng xuất xứ mẫu vải rèm từ các nước Châu Âu như Bỉ, Hà Lan, Pháp… đều tích hợp các tiện ích tối ưu như chống nắng, cản sáng và chất lượng vượt trội đã được khẳng định trên toàn thế giới. Đặc điểm này có lẽ xuất phát từ chuẩn mực về cái đẹp của người Châu Âu : tốt nhưng phải đẹp, và đẹp thì cần phải đẳng cấp. Thế nên dễ hiểu vì sao việc chọn lựa các chất liệu vải may rèm mang phong cách Châu Âu đang trở thành xu hướng rất được ưa chuộng trong các gia đình Việt hiện đại.
 Một trong những loại sản phẩm rèm cửa nói trên, chính là các sản phẩm [rèm vải cao cấp](http://thegioiremviet.com/man-cua/rem-vai-30.html) của Acacia có xuất xứ từ Bỉ ,chúng được ưa chuộng bởi độ bền vượt trội, an toàn cho sức khỏe người sử dụng và đặc biệt kiểu dáng mang đậm tính chất của Châu Âu.
+
+Nguồn: http://thegioiremviet.com/tu-van-khach-hang/48/rem-cua-phong-cach-chau-au.html
